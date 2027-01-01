@@ -1,7 +1,7 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (MURSALIN FF)
 // =======================================================
-var website_name = "YASIN";
+var website_name = "MURSALIN FF";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
